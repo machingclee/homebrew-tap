@@ -6,7 +6,7 @@
 # has to stay in step with the workflow's ASSET_STEM.
 cask "pdf-focus-viewer" do
   version "1.0.1"
-  sha256 ""
+  sha256 "621ddd62196870744de9bb6c5dcba09a00b80f76735471264e9fd361f7c72c46"
 
   url "https://github.com/machingclee/focusable-pdf-reader/releases/download/v#{version}/PDF.Focus.Viewer_#{version}_aarch64.dmg"
   name "PDF Focus Viewer"
