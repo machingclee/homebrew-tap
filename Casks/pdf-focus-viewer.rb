@@ -5,8 +5,8 @@
 # url interpolates #{version}, so the asset name is the only other thing that
 # has to stay in step with the workflow's ASSET_STEM.
 cask "pdf-focus-viewer" do
-  version "1.1.0"
-  sha256 "646511f472099c2287d24767ba59b23a28bf6993c03345f21832845ac5704bf8"
+  version "1.1.1"
+  sha256 "cdfdacd73123c096467739f706b0c317a7223633bf9c2aa864ef218463746c47"
 
   url "https://github.com/machingclee/focusable-pdf-reader/releases/download/v#{version}/PDF.Focus.Viewer_#{version}_aarch64.dmg"
   name "PDF Focus Viewer"
