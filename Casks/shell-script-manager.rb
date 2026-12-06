@@ -5,8 +5,8 @@
 # url interpolates #{version}, so the asset name is the only other thing that
 # has to stay in step with the workflow's ASSET_STEM.
 cask "shell-script-manager" do
-  version "2.4.2"
-  sha256 "352916b28d3c032f3f250e075e5f85b58bc09fce33493ccf6ed83f5478356683"
+  version "2.5.0"
+  sha256 "85b4e740ab52a849fdfbb22ce2a04be34ee0b3c8729bd9ed73606d74a6901251"
 
   url "https://github.com/machingclee/2025-10-27-shell-script-manager-tauri/releases/download/v#{version}/shell-script-manager_#{version}_aarch64.dmg"
   name "Shell Script Manager"
